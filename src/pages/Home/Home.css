@@ -1,0 +1,117 @@
+.home {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.home-container {
+  background-color: #1A1F2C;
+  border: 1px solid #2F3548;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.home-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.home-cabecalho h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-contador {
+  color: #7E889E;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.home-btn-cadastrar {
+  background-color: #F0A857;
+  color: #161A26;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.home-btn-cadastrar:hover {
+  background-color: #f5bc7e;
+}
+
+.home-btn-cadastrar:active {
+  transform: scale(0.98);
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.home-aviso {
+  color: #C4C8D6;
+  padding: 24px 0;
+}
+
+.home-card-novo {
+  aspect-ratio: 3 / 4;
+  background-color: transparent;
+  border: 2px dashed #2F3548;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+  color: #7E889E;
+}
+
+.home-card-novo:hover {
+  border-color: #F0A857;
+  background-color: rgba(240, 168, 87, 0.05);
+  color: #F0A857;
+}
+
+.home-card-novo-icone {
+  font-size: 2rem;
+  font-weight: 300;
+}
+
+.home-card-novo-texto {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .home {
+    padding: 24px 12px;
+  }
+  
+  .home-container {
+    padding: 20px;
+  }
+  
+  .home-cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .home-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}

@@ -1,0 +1,107 @@
+.detonado {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.btn-voltar {
+  background-color: transparent;
+  color: #E8E9F0;
+  border: 1px solid #2F3548;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-voltar:hover {
+  background-color: #212636;
+  border-color: #F0A857;
+}
+
+.detonado-cabecalho {
+  display: flex;
+  gap: 24px;
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  align-items: flex-start;
+}
+
+.detonado-capa {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.detonado-info {
+  flex: 1;
+}
+
+.detonado-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.75rem;
+  margin-bottom: 8px;
+}
+
+.detonado-plataforma {
+  color: #F0A857;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detonado-descricao {
+  color: #C4C8D6;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.detonado-subtitulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+.detonado-aviso {
+  color: #C4C8D6;
+  padding: 24px 0;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .detonado {
+    padding: 24px 16px;
+  }
+  
+  .detonado-cabecalho {
+    flex-direction: column;
+    padding: 16px;
+  }
+  
+  .detonado-capa {
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+  }
+  
+  .detonado-titulo {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+  
+  .detonado-plataforma,
+  .detonado-descricao {
+    text-align: center;
+  }
+}

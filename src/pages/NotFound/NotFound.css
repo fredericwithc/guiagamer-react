@@ -1,0 +1,72 @@
+.notfound {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.notfound-conteudo {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 48px 32px;
+}
+
+.notfound-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #F0A857;
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.notfound-subtitulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.notfound-descricao {
+  color: #C4C8D6;
+  margin-bottom: 8px;
+}
+
+.notfound-descricao code {
+  background-color: #1D2230;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #F0A857;
+  font-family: monospace;
+}
+
+.notfound-mensagem {
+  color: #7E889E;
+  margin-bottom: 32px;
+  font-size: 0.95rem;
+}
+
+.notfound-botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .notfound {
+    padding: 40px 16px;
+  }
+  
+  .notfound-conteudo {
+    padding: 32px 20px;
+  }
+  
+  .notfound-titulo {
+    font-size: 4rem;
+  }
+  
+  .notfound-subtitulo {
+    font-size: 1.25rem;
+  }
+}

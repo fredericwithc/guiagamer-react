@@ -1,0 +1,91 @@
+.game-card {
+  cursor: pointer;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+}
+
+.game-card-capa {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background-color: #1D2230;
+  border: 1px solid #2F3548;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s;
+}
+
+.game-card:hover .game-card-capa {
+  border-color: #F0A857;
+}
+
+.game-card-capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.game-card-capa-placeholder {
+  color: #7E889E;
+  font-size: 0.85rem;
+}
+
+.game-card-progresso {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  height: 4px;
+  background-color: rgba(47, 53, 72, 0.6);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.game-card-progresso-barra {
+  height: 100%;
+  background-color: #5FBF8A;
+  border-radius: 999px;
+  transition: width 0.3s;
+}
+
+.game-card-info {
+  padding: 12px 4px 0;
+}
+
+.game-card-nome {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.game-card-meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.game-card-plataforma {
+  color: #F0A857;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.game-card-status {
+  color: #7E889E;
+  font-size: 0.8rem;
+}

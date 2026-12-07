@@ -1,0 +1,79 @@
+{
+  "jogos": [
+    {
+      "id": 1,
+      "nome": "Pokemon FireRed",
+      "plataforma": "Game Boy Advance",
+      "descricao": "RPG classico da Nintendo onde voce eh um treinador Pokemon na regiao de Kanto.",
+      "imagem_url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/pokemonfireredleafgreen/16x9_NSwitch_PokemonFireRed_UK_image1600w.jpg",
+      "etapas": [
+        {
+          "id": 1,
+          "numero": 1,
+          "titulo": "Explorando seu quarto",
+          "pista_leve": "Antes de sair pra sua aventura, da uma olhada pelo seu quarto. Existe um item util escondido.",
+          "pista_media": "No seu quarto, ha um item de cura escondido em um dos objetos eletronicos.",
+          "resposta_completa": "Va ate o computador no seu quarto e interaja com ele. Dentro voce encontra uma Potion. Pegue antes de sair."
+        },
+        {
+          "id": 2,
+          "numero": 2,
+          "titulo": "Saindo de Pallet Town",
+          "pista_leve": "Voce quer explorar, mas alguem importante vai aparecer antes de voce come\u00e7ar.",
+          "pista_media": "Ao tentar sair pelo norte, o Professor Carvalho vai te interceptar e te levar ao laboratorio.",
+          "resposta_completa": "Va ao norte de Pallet Town. O Professor Carvalho vai aparecer e te levar ao laboratorio dele pra escolher seu primeiro Pokemon."
+        },
+        {
+          "id": 3,
+          "numero": 3,
+          "titulo": "Escolhendo seu Pokemon",
+          "pista_leve": "No laboratorio, voce faz uma escolha importante. Cada opcao tem vantagens.",
+          "pista_media": "O professor oferece 3 Pokemons: um de fogo, um de agua e um de grama.",
+          "resposta_completa": "Escolha entre Bulbasaur (grama), Squirtle (agua) ou Charmander (fogo). Bulbasaur eh mais facil no comeco. Seu rival vai pegar o que eh forte contra o seu."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "The Legend of Zelda: Link's Awakening",
+      "plataforma": "Nintendo Switch",
+      "descricao": "Link acorda em uma ilha misteriosa e precisa despertar o Peixe-Vento pra voltar pra casa.",
+      "imagem_url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000020033/df825d5fc6747b66b051f5d3ba6a412fe625ea7878b6a10c93bb8312195682b1",
+      "etapas": [
+        {
+          "id": 4,
+          "numero": 1,
+          "titulo": "Chegando em Mabe Village",
+          "pista_leve": "Depois de acordar na praia, voce precisa procurar ajuda em um lugar proximo.",
+          "pista_media": "Siga o caminho ate Mabe Village pra encontrar Marin e descobrir o que aconteceu.",
+          "resposta_completa": "Da praia, va pro norte ate Mabe Village. Entre na casa com telhado vermelho onde Marin cuida de voce. Converse com ela e depois com Tarin."
+        },
+        {
+          "id": 5,
+          "numero": 2,
+          "titulo": "Recuperando a espada",
+          "pista_leve": "Voce precisa da sua espada de volta. Ela foi parar em algum lugar que voce conhece.",
+          "pista_media": "A espada esta na praia, no mesmo lugar onde voce acordou.",
+          "resposta_completa": "Volte pra praia onde comecou o jogo. A espada esta la na areia. Pegue ela antes de continuar a aventura."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Super Mario World",
+      "plataforma": "SNES",
+      "descricao": "Mario precisa salvar a Princesa Peach e explorar a Dinosaur Land com a ajuda do Yoshi.",
+      "imagem_url": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/super_nintendo_5/H2x1_SNES_SuperMarioWorld_image1600w.jpg",
+      "etapas": [
+        {
+          "id": 6,
+          "numero": 1,
+          "titulo": "Yoshi's Island 1",
+          "pista_leve": "A primeira fase tem um segredo escondido que te da acesso a um caminho alternativo.",
+          "pista_media": "Perto do final da fase, ha uma saida secreta com uma chave.",
+          "resposta_completa": "No final da fase, va ate a area com a key door. Pegue a chave que esta escondida e leve ate a porta trancada pra desbloquear Yoshi's Island 4."
+        }
+      ]
+    }
+  ]
+}

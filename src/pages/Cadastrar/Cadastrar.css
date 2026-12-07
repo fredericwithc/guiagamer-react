@@ -1,0 +1,72 @@
+.cadastrar {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.cadastrar-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.75rem;
+  margin: 24px 0 8px 0;
+}
+
+.cadastrar-rota {
+  color: #7E889E;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+}
+
+.cadastrar-rota code {
+  background-color: #1D2230;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #F0A857;
+  font-family: monospace;
+}
+
+.cadastrar-form {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.cadastrar-botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.cadastrar-sucesso {
+  background-color: rgba(95, 191, 138, 0.1);
+  border: 1px solid #5FBF8A;
+  color: #5FBF8A;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .cadastrar {
+    padding: 24px 16px;
+  }
+  
+  .cadastrar-form {
+    padding: 20px;
+  }
+  
+  .cadastrar-titulo {
+    font-size: 1.4rem;
+  }
+  
+  .cadastrar-botoes {
+    flex-direction: column-reverse;
+  }
+  
+  .cadastrar-botoes button {
+    width: 100%;
+  }
+}

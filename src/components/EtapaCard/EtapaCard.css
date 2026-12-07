@@ -1,0 +1,116 @@
+.etapa-card {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.etapa-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.etapa-numero {
+  color: #F0A857;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.etapa-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.etapa-botoes {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.btn-pista {
+  background-color: #1D2230;
+  color: #E8E9F0;
+  border: 1px solid #2F3548;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-pista:hover {
+  background-color: #2F3548;
+  border-color: #F0A857;
+}
+
+.btn-pista.ativo {
+  background-color: #F0A857;
+  color: #161A26;
+  border-color: #F0A857;
+  font-weight: 600;
+}
+
+.etapa-pista-revelada {
+  background-color: #1D2230;
+  border-left: 3px solid #F0A857;
+  padding: 16px;
+  border-radius: 6px;
+  color: #C4C8D6;
+  line-height: 1.6;
+}
+
+.etapa-card.etapa-concluida {
+  opacity: 0.7;
+  border-color: #5FBF8A;
+}
+
+.etapa-check {
+  color: #5FBF8A;
+  margin-right: 4px;
+}
+
+.btn-concluir {
+  margin-top: 16px;
+  background-color: #5FBF8A;
+  color: #161A26;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.btn-concluir:hover {
+  background-color: #6ccf96;
+}
+
+.btn-concluir.desfazer {
+  background-color: transparent;
+  color: #5FBF8A;
+  border: 1px solid #5FBF8A;
+}
+
+.btn-concluir.desfazer:hover {
+  background-color: rgba(95, 191, 138, 0.1);
+}
+
+@media (max-width: 600px) {
+  .etapa-card {
+    padding: 16px;
+  }
+  
+  .btn-pista {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
