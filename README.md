@@ -2,7 +2,7 @@
 
 Interface web do **GuiaGamer** feita em React, um app de detonados de jogos com sistema de pistas progressivas para evitar spoilers indesejados.
 
-Este MVP foi desenvolvido para a pos-graduacao em Desenvolvimento Front-end Avancado da PUC-Rio, utilizando React, React Router e CSS.
+Este MVP foi desenvolvido para a pos-graduacao em Desenvolvimento Front-end Avancado da PUC-Rio, utilizando React, React Router e CSS puro.
 
 ## Sobre o projeto
 
@@ -20,7 +20,7 @@ Para evitar spoilers, o app oferece um sistema de pistas em 3 niveis:
 
 Assim, o jogador escolhe quanto quer revelar a cada momento.
 
-Alem disso, o app permite marcar etapas como concluidas, com persistencia do progresso via localStorage, ajudando o jogador a acompanhar seu avanco em cada jogo.
+Alem disso, o app permite marcar etapas como concluidas, com persistencia do progresso via localStorage, ajudando o jogador a acompanhar seu avanco em cada jogo. A Home mostra uma barra de progresso dinamica para cada jogo baseada nas etapas concluidas.
 
 ## Tecnologias usadas
 
@@ -54,27 +54,29 @@ Alem disso, o app permite marcar etapas como concluidas, com persistencia do pro
 ```
 guiagamer-react/
 ├── public/
-│   └── imagens/          (capas dos jogos)
+│   └── imagens/              (capas dos jogos)
 ├── src/
-│   ├── components/       (componentes reutilizaveis)
-│   │   ├── Header/
-│   │   ├── Footer/
-│   │   ├── GameCard/
-│   │   ├── EtapaCard/
+│   ├── assets/
+│   ├── components/           (componentes reutilizaveis)
 │   │   ├── Button/
-│   │   └── FormField/
-│   ├── pages/            (paginas da aplicacao)
-│   │   ├── Home/
-│   │   ├── Detonado/
+│   │   ├── EtapaCard/
+│   │   ├── Footer/
+│   │   ├── FormField/
+│   │   ├── GameCard/
+│   │   └── Header/
+│   ├── pages/                (paginas da aplicacao)
 │   │   ├── Cadastrar/
+│   │   ├── CadastrarEtapa/
+│   │   ├── Detonado/
+│   │   ├── Home/
 │   │   └── NotFound/
-│   ├── data/             (dados simulados em JSON)
+│   ├── data/                 (dados simulados em JSON)
 │   │   └── jogos.json
-│   ├── utils/            (funcoes utilitarias)
+│   ├── utils/                (funcoes utilitarias)
 │   │   └── progresso.js
-│   ├── App.jsx           (rotas principais)
-│   ├── main.jsx          (ponto de entrada)
-│   └── index.css         (estilos globais)
+│   ├── App.jsx               (rotas principais)
+│   ├── main.jsx              (ponto de entrada)
+│   └── index.css             (estilos globais)
 └── index.html
 ```
 
@@ -89,61 +91,71 @@ Cabecalho com logo, tagline e menu de navegacao. Aparece em todas as paginas.
 Rodape com logo, tagline e copyright. Aparece em todas as paginas.
 
 ### 3. GameCard
-Card de jogo utilizado na Home. Mostra capa, nome, plataforma e barra de progresso.
+Card de jogo utilizado na Home. Mostra capa, nome, plataforma e barra de progresso dinamica baseada no localStorage.
 
 ### 4. EtapaCard
-Card de etapa utilizado no Detonado. Contem o sistema de pistas progressivas e botao de concluir.
+Card de etapa utilizado no Detonado. Contem o sistema de pistas progressivas e botao de concluir etapa.
 
 ### 5. Button
 Botao reutilizavel com variantes (primary, secondary, danger), suporte a tooltip e diferentes tipos.
 
 ### 6. FormField
-Campo de formulario reutilizavel que renderiza input ou textarea, com label e indicador de obrigatoriedade.
+Campo de formulario reutilizavel que renderiza input ou textarea, com label e indicador de obrigatoriedade. Usado em todos os formularios do app.
 
 ## Paginas
 
 ### Home (`/`)
-Lista todos os jogos cadastrados em formato de cards. Permite criar novo jogo.
+Lista todos os jogos cadastrados em formato de cards com barra de progresso. Permite criar novo jogo.
 
 ### Detonado (`/detonado/:id`)
-Mostra as etapas de um jogo especifico. Usa o parametro `:id` da URL para carregar os dados corretos.
+Mostra as etapas de um jogo especifico. Usa o parametro `:id` da URL para carregar os dados corretos. Permite marcar etapas como concluidas e cadastrar novas etapas.
 
 ### Cadastrar (`/cadastrar`)
 Formulario para cadastrar um novo jogo. Mostra a rota atual usando `useLocation`.
 
+### CadastrarEtapa (`/detonado/:id/cadastrar-etapa`)
+Formulario para cadastrar uma nova etapa em um jogo especifico. Usa `useParams` para identificar o jogo correto.
+
 ### NotFound (`*`)
-Pagina 404 personalizada para rotas inexistentes.
+Pagina 404 personalizada para rotas inexistentes. Mostra qual URL o usuario tentou acessar.
 
 ## Hooks do React Router utilizados
 
 - **useNavigate**: navegacao programatica apos acoes do usuario (voltar, apos cadastro)
-- **useParams**: captura o `:id` do jogo na URL `/detonado/:id`
+- **useParams**: captura o `:id` do jogo na URL `/detonado/:id` e `/detonado/:id/cadastrar-etapa`
 - **useLocation**: exibe a rota atual na pagina de cadastro e na 404
 
 ## Hooks do React utilizados
 
-- **useState**: controle de estados locais (formularios, pistas abertas, carregamento)
+- **useState**: controle de estados locais (formularios, pistas abertas, carregamento, progresso)
 - **useEffect**: simular requisicoes com delay e carregar dados ao montar o componente
 
 ## Simulacao de requisicoes
 
 Conforme o escopo do MVP, as requisicoes a um servidor sao simuladas atraves da leitura de um arquivo JSON local em `src/data/jogos.json`.
 
-O arquivo contem a lista de jogos com suas etapas e pistas, simulando o retorno de uma API.
+O arquivo contem a lista de jogos com suas etapas e pistas, simulando o retorno de uma API. Um delay de 500ms com `setTimeout` simula o tempo de uma requisicao real, permitindo mostrar o indicador de carregamento.
 
 ## Persistencia com localStorage
 
-O progresso do usuario (etapas marcadas como concluidas) e salvo no localStorage do navegador, garantindo que o estado persista entre sessoes.
+O progresso do usuario (etapas marcadas como concluidas) eh salvo no localStorage do navegador, garantindo que o estado persista entre sessoes.
 
-Funcoes utilitarias para gerenciar o progresso estao em `src/utils/progresso.js`.
+Funcoes utilitarias para gerenciar o progresso estao em `src/utils/progresso.js`:
+
+- **getEtapasConcluidas(jogoId)**: retorna array com IDs das etapas concluidas do jogo
+- **toggleEtapaConcluida(jogoId, etapaId)**: marca ou desmarca uma etapa como concluida
+- **isEtapaConcluida(jogoId, etapaId)**: verifica se uma etapa especifica esta concluida
+
+A barra de progresso dos cards na Home eh calculada em tempo real baseada nesses dados.
 
 ## Usabilidade e responsividade
 
 - **Loaders**: feedback visual durante o "carregamento" das requisicoes simuladas
-- **Mensagens condicionais**: avisos como "nenhum jogo cadastrado" ou "jogo nao encontrado"
+- **Mensagens condicionais**: avisos como "Nao iniciado", "X de Y etapas", "jogo nao encontrado", "nenhuma etapa cadastrada"
 - **Tooltips**: textos explicativos ao passar o mouse nos botoes
 - **Layout responsivo**: adaptacao para desktop, tablet e mobile via media queries
 - **Feedback de acoes**: estados visuais para botoes (hover, ativo, concluido)
+- **Barra de progresso visual**: indicacao grafica de quanto o usuario avancou em cada jogo
 
 ## Paleta de cores
 
