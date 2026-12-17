@@ -89,3 +89,25 @@
   color: #7E889E;
   font-size: 0.8rem;
 }
+
+@media (max-width: 600px) {
+  .game-card-capa {
+    aspect-ratio: 3 / 4;
+  }
+  
+  .game-card-nome {
+    font-size: 0.9rem;
+  }
+  
+  .game-card-plataforma {
+    font-size: 0.65rem;
+  }
+  
+  .game-card-status {
+    font-size: 0.75rem;
+  }
+  
+  .game-card-info {
+    padding: 10px 2px 0;
+  }
+}
