@@ -55,7 +55,16 @@ function Detonado() {
         </div>
       </div>
 
-      <h3 className="detonado-subtitulo">Etapas</h3>
+      <div className="detonado-etapas-cabecalho">
+        <h3 className="detonado-subtitulo">Etapas</h3>
+        <button 
+          className="detonado-btn-nova-etapa"
+          onClick={() => navigate(`/detonado/${jogo.id}/cadastrar-etapa`)}
+          title="Cadastrar uma nova etapa para este jogo"
+        >
+          + Cadastrar etapa
+        </button>
+      </div>
       
       {jogo.etapas && jogo.etapas.length > 0 ? (
         <div className="detonado-etapas">

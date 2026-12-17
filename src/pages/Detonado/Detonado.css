@@ -70,13 +70,39 @@
   font-family: 'Space Grotesk', sans-serif;
   color: #E8E9F0;
   font-size: 1.25rem;
-  margin-bottom: 16px;
 }
 
 .detonado-aviso {
   color: #C4C8D6;
   padding: 24px 0;
   text-align: center;
+}
+
+.detonado-etapas-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.detonado-btn-nova-etapa {
+  background-color: #F0A857;
+  color: #161A26;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.detonado-btn-nova-etapa:hover {
+  background-color: #f5bc7e;
+}
+
+.detonado-btn-nova-etapa:active {
+  transform: scale(0.98);
 }
 
 @media (max-width: 700px) {

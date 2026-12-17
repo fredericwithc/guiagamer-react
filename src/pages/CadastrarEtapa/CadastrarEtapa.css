@@ -1,0 +1,75 @@
+.cadastrar-etapa {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  width: 100%;
+}
+
+.cadastrar-etapa-form {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 40px 48px;
+  width: 100%;
+}
+
+.cadastrar-etapa-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #E8E9F0;
+  font-size: 1.75rem;
+  margin: 24px 0 4px 0;
+}
+
+.cadastrar-etapa-jogo {
+  color: #C4C8D6;
+  margin-bottom: 8px;
+}
+
+.cadastrar-etapa-jogo strong {
+  color: #F0A857;
+}
+
+.cadastrar-etapa-rota {
+  color: #7E889E;
+  font-size: 0.85rem;
+  margin-bottom: 24px;
+}
+
+.cadastrar-etapa-rota code {
+  background-color: #1D2230;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #F0A857;
+  font-family: monospace;
+}
+
+.cadastrar-etapa-form {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.cadastrar-etapa-botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.cadastrar-etapa-sucesso {
+  background-color: rgba(95, 191, 138, 0.1);
+  border: 1px solid #5FBF8A;
+  color: #5FBF8A;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.cadastrar-etapa-aviso {
+  color: #C4C8D6;
+  padding: 24px 0;
+  text-align: center;
+  margin-bottom: 16px;
+}

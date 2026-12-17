@@ -1,7 +1,16 @@
 .cadastrar {
-  max-width: 700px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 48px 20px;
+  width: 100%;
+}
+
+.cadastrar-form {
+  background-color: #212636;
+  border: 1px solid #2F3548;
+  border-radius: 12px;
+  padding: 40px 48px;
+  width: 100%;
 }
 
 .cadastrar-titulo {
